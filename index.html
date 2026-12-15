@@ -134,8 +134,19 @@
     border-radius: 999px;
     padding: 10px 22px;
   }
-  /* When the App Store link is live, replace the span with:
-     <a class="coming-soon" href="APP_STORE_URL">Download on the App&nbsp;Store</a> */
+
+  /* Apple's official "Download on the App Store" badge. Apple's guidelines:
+     use the artwork unaltered (no recolouring), keep clear space around it,
+     and don't make it smaller than 40px tall on screen. */
+  .store-badge {
+    margin-top: 22px;
+    display: inline-block;
+    line-height: 0;
+  }
+  .store-badge img {
+    height: 54px;
+    width: auto;
+  }
 
   .price-line {
     margin-top: 22px;
@@ -466,8 +477,9 @@
     at the real height of the land.
   </p>
 
-  <!-- Swap this span for the App Store badge link at launch (see CSS comment) -->
-  <span class="coming-soon">Coming Dec 15, 2026 to the App&nbsp;Store</span>
+  <a class="store-badge" href="https://apps.apple.com/us/app/waybeam/id6806494341">
+    <img src="appstore-badge.svg" alt="Download on the App Store">
+  </a>
 
   <p class="price-line">One-time purchase <span class="gold" style="color:var(--gold)">·</span> no subscription</p>
 
