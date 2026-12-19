@@ -123,6 +123,27 @@
     font-size: 16px;
   }
 
+  /* Phone-only hero: visitors arriving from an ad should see the real app,
+     a one-line explanation and the App Store button without scrolling. */
+  .hero-photo, .hero-sub-short { display: none; }
+
+  @media (max-width: 480px) {
+    .beam, .orb-zone { height: 9vh; }
+    .hero-photo {
+      display: block;
+      width: 100%;
+      height: 34vh;
+      margin-top: 16px;
+      object-fit: cover;
+      object-position: 50% 52%; /* keeps the sun, ridge and beacon in frame */
+      border-radius: 18px;
+    }
+    .hero-sub { display: none; }
+    .hero-sub-short { display: block; margin-top: 16px; font-size: 17px; line-height: 1.45; }
+    .hero .store-badge { margin-top: 16px; }
+    .hero .price-line { margin-top: 16px; }
+  }
+
   .coming-soon {
     margin-top: 22px;
     display: inline-block;
@@ -470,6 +491,11 @@
 
   <h1>WayBeam</h1>
   <p class="tagline">See your way there.</p>
+
+  <img class="hero-photo" src="waybeam-hero.jpg"
+       alt="WayBeam at sunset: a beam of light coming down to a gold beacon over a Los Angeles neighborhood.">
+
+  <p class="hero-sub-short">Pick a place. Hold up your phone. A beam of light shows you where it is.</p>
 
   <p class="hero-sub">
     Point your camera at the horizon, and a beacon of light marks the direction
